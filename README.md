@@ -7,15 +7,15 @@ With this browser extension you can: **block distracting websites instantly, get
 
 ## How to install for Google:
 
-1. Go to the Releases page.
-2. Download the latest extension .zip file.
-3. Extract the ZIP file to a folder on your computer.
-4. Open Google Chrome.
-5. Go to chrome://extensions.
-6. Turn on Developer mode (top-right corner).
-7. Click Load unpacked.
-8. Select the folder you extracted. Make sure it contains the manifest.json file.
-9. The extension should now appear in Chrome!
+1. Go to the Releases page. (on the right of this page)
+2. Download the latest extension .zip file, not source code. 
+3. Right click and extract the ZIP file to a folder on your computer.
+5. Open Google Chrome.
+6. Type chrome://extensions in the top bar.
+7. Turn on Developer mode (top-right corner).
+8. Click Load unpacked.
+9. Select the folder you extracted. Make sure this is the one containing the manifest.json file.
+10. The extension should now appear in Chrome!
 
 Optional: Click the puzzle-piece icon next to Chrome's address bar and pin the extension for easy access.
 
